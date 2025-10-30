@@ -1,0 +1,2 @@
+class RobotFellException(Exception):
+    pass
